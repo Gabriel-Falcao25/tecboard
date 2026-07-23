@@ -1,0 +1,147 @@
+/*Definição desktop*/
+@font-face {
+    font-family: 'unbounded';
+    src: url("../fonts/Unbounded-Bold.ttf") 
+    format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: poppins;
+    src: url("../fonts/Poppins-Regular.ttf") 
+    format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Reset CSS de Eric Meyer - versão reduzida */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* 
+    hexadecimal #ff000
+    nomeada: red;
+    rgb(255,0,0);
+*/
+/* Estilo Desktop */
+body {
+    background-color: #0E1014;
+    color: #FFFFFF;
+}
+
+header img{
+    display: block; /* remove o espaço em branco abaixo da imagem */
+   
+    margin: 75px 0 0 360px; /* centraliza a imagem horizontalmente */
+}
+h1{
+    font-size: 64px;
+    font-family: 'unbounded', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 60px;
+}
+
+h1 span{
+    color: #9747FF;
+}
+
+p{
+    font-size: 24px;
+    font-family: 'poppins', sans-serif;
+    font-weight: 400;
+    text-align: center;
+    margin: 24px auto 0; /* primeiro valor sempre indica a parte de cima (24px) e o segundo valor centraliza o parágrafo horizontalmente */
+    width: 792px; /* define a largura do parágrafo */
+}
+
+a{
+    color: #FFFFFF;  
+    font-family: 'poppins', sans-serif;
+    font-size: 24px;   
+    text-decoration: none;   /* remove o sublinhado do link */
+    background-color: #9747FF;
+    width: 340px;
+    height: 66px;      
+    display: block;   /* transforma o link em bloco */
+    text-align: center;   /* centraliza o texto horizontalmente */
+    line-height: 66px;    /* centraliza o texto verticalmente */
+    border-radius: 36px; /* curvatura do botão */
+    margin: 40px auto; /* primeiro valor sempre indica a parte de cima (40px) e o segundo valor centraliza o botão horizontalmente */
+}  
+
+a:hover{ /* efeito de "hover" ao passar o mouse no elemento no caso o botão, mude para cor abaixo*/
+    background-color: #8233E8;
+}
+
+section img{
+    display: block; /* remove o espaço em branco abaixo da imagem */
+    width: 792px;
+    height: 446px;
+    margin: 0 auto; /* centraliza a imagem horizontalmente */
+}
+
+section img{
+        display: block; /* remove o espaço em branco abaixo da imagem */
+}
+
+@media (max-width: 768px) {
+    /* Estilo Tablet */
+
+    
+
+    header img{   
+        margin: 65px 0 0 60px; /* centraliza a imagem horizontalmente */
+    
+    }
+
+    p{
+        width: 468px; /* define a largura do parágrafo */
+    }  
+
+}
+
+@media (max-width: 375px) {
+    /* Estilo Mobile */
+
+    header img{   
+        margin: 32px 0 0 16px; /* centraliza a imagem horizontalmente */
+    }
+  h1{
+        font-size: 40px;
+    }
+    p{
+        font-size: 20px;
+        width: 251px; /* define a largura do parágrafo */
+    }  
+   a{
+        width: 251px;
+        height: 66px;   
+        font-size: 20px;   
+    }
+    section img{
+        width: 340px;   /* define a largura da imagem */
+        height: 192px; /* define a altura da imagem */
+    }
+
+}
